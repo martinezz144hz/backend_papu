@@ -1,0 +1,9 @@
+ms-auth/vendor/
+ms-reservas/vendor/
+ms-productos/vendor/
+ms-pedidos/vendor/
+
+ms-auth/.env
+ms-reservas/.env
+ms-productos/.env
+ms-pedidos/.env
